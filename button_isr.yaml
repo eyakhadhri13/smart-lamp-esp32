@@ -1,0 +1,14 @@
+name: Button ISR smoke test
+version: 1
+steps:
+  - wait-serial: "ets Jul 29 2019"
+  - set-control:
+      part-id: btn1
+      control: pressed
+      value: 1
+  - delay: 100ms
+  - set-control:
+      part-id: btn1
+      control: pressed
+      value: 0
+  - wait-serial: "pressed"
